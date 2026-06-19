@@ -1,0 +1,42 @@
+.widget {
+  display: flex;
+  flex-flow: column nowrap;
+  break-inside: avoid;
+  margin-bottom: 1rem;
+  padding-right: 10px;
+  border: 0 none;
+}
+
+.widget__top-image {
+  width: 100px;
+  height: 100px;
+  margin-top: 0.5rem;
+  border-radius: 50%;
+  border: 2px solid #666666;
+  overflow: hidden;
+  background-color: #008080;
+}
+
+.widget__top-image img {
+  width: 100%;
+}
+
+.widget__content {
+  margin: 0.5rem 0.5rem 0.5rem 0;
+  overflow: hidden;
+}
+
+.widget__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.widget__title a {
+  text-decoration: none;
+  color: #333333;
+}
+
+.widget__title a:hover {
+  color: #cc0000;
+}

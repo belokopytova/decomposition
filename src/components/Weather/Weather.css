@@ -1,0 +1,30 @@
+.weather {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.weather__now {
+  display: flex;
+  flex-flow: row nowrap;
+  height: 50px;
+  margin-right: 0.5rem;
+}
+
+.weather__temp {
+  font-size: 2rem;
+}
+
+.weather__forecast {
+  display: flex;
+  flex-flow: column nowrap;
+  font-size: 1rem;
+}
+
+.weather__day {
+  display: flex;
+  gap: 5px;
+}
+
+.weather__title {
+  color: #999999;
+}

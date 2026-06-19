@@ -1,0 +1,19 @@
+.service-tab-bar {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  overflow-x: auto;
+}
+
+.service-tab-bar__item {
+  display: block;
+  padding: 0.5rem 1rem;
+  white-space: nowrap;
+  text-decoration: none;
+  color: #333333;
+}
+
+.service-tab-bar__item:hover {
+  color: #cc0000;
+}

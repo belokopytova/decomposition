@@ -1,0 +1,21 @@
+.popular-list__item {
+  margin: 0.5rem 0;
+}
+
+.popular-list__title {
+  display: block;
+  text-decoration: none;
+  color: #333333;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.popular-list__title:hover {
+  color: #cc0000;
+}
+
+.popular-list__descr {
+  display: block;
+  color: #999999;
+  font-size: 13px;
+}

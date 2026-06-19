@@ -1,0 +1,20 @@
+.tv-widget__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.tv-widget__item {
+  display: flex;
+  gap: 10px;
+  margin: 0.5rem 0;
+  font-size: 14px;
+}
+
+.tv-widget__time {
+  min-width: 50px;
+}
+
+.tv-widget__channel {
+  color: #999999;
+}
